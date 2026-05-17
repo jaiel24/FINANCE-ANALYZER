@@ -1,0 +1,194 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1f2937;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background: white;
+}
+
+button {
+  margin-top: 12px;
+  margin-right: 6px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.result {
+  min-height: 150px;
+}
+
+.dashboard-card {
+  margin-top: 20px;
+}
+
+.chart-box {
+  margin-top: 25px;
+  padding: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+canvas {
+  max-height: 350px;
+  margin-top: 10px;
+}
+
+.health-score-card,
+.insight-card,
+.ai-recommendation-card {
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #f9fafb;
+  margin-bottom: 20px;
+}
+
+.health-score-card {
+  text-align: center;
+}
+
+.ai-recommendation-card {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.insight-card {
+  background: #f8fafc;
+}
+
+.score-circle {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  margin: 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  font-weight: bold;
+}
+
+.score-circle span {
+  font-size: 42px;
+}
+
+.score-circle small {
+  font-size: 16px;
+}
+
+.score-rating {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.score-excellent {
+  background: #16a34a;
+  color: #16a34a;
+}
+
+.score-good {
+  background: #2563eb;
+  color: #2563eb;
+}
+
+.score-warning {
+  background: #f59e0b;
+  color: #f59e0b;
+}
+
+.score-critical {
+  background: #dc2626;
+  color: #dc2626;
+}
+
+.score-circle.score-excellent,
+.score-circle.score-good,
+.score-circle.score-warning,
+.score-circle.score-critical {
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #e5e7eb;
+}
+
+.warning {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.good {
+  color: #15803d;
+  font-weight: bold;
+}
+
+hr {
+  margin: 20px 0;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+p {
+  line-height: 1.5;
+}

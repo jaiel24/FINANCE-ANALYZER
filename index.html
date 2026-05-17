@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal Financial Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Personal Financial Analyzer</h1>
+
+    <div class="card">
+      <h2>Upload Transactions</h2>
+      <input type="file" id="fileInput" accept=".csv,.pdf" />
+      <button onclick="uploadFile()">UPLOAD</button>
+      <p id="uploadStatus"></p>
+    </div>
+
+    <div class="card">
+      <h2>Analysis Filters</h2>
+
+      <label>Year</label>
+      <select id="analysisYear">
+        <option value="">Upload file first</option>
+      </select>
+
+      <label>Rent, Water and Electricity</label>
+      <select id="rentName">
+        <option value="">Upload file first</option>
+      </select>
+
+      <label>Salary</label>
+      <select id="salaryName">
+        <option value="">Upload file first</option>
+      </select>
+    </div>
+
+    <div class="card">
+      <h2>Financial Questions</h2>
+
+      <button onclick="analyzePast3Months()">Analyze my spending for the past 3 months</button>
+      <button onclick="compareMonth()">Compare this month to last month</button>
+      <button onclick="analyzeFullYear()">Analyze</button>
+      <button onclick="showDashboard()">Monthly Dashboard</button>
+    </div>
+
+    <div class="card result">
+      <h2>Result</h2>
+      <div id="output">Upload your transaction file to begin.</div>
+    </div>
+
+    <div class="card dashboard-card">
+      <h2>Monthly Dashboard</h2>
+
+      <div class="chart-box">
+        <h3>Monthly Income vs Expenses</h3>
+        <canvas id="monthlyIncomeExpenseChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Monthly Savings</h3>
+        <canvas id="monthlySavingsChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h3>Category Breakdown</h3>
+        <canvas id="categoryBreakdownChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
